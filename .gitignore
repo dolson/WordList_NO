@@ -1,0 +1,15 @@
+# Downloaded source data (reproducible via 01_build_candidates.py)
+data/frequency_raw.txt
+data/ordbank.tar.gz
+data/ordbank/
+
+# Intermediate pipeline files
+data/candidates.json
+data/enriched_batches/
+data/failed_batches.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
