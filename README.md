@@ -1,4 +1,4 @@
-# Leximap — Norwegian Bokmål Frequency Word List
+# WordList_NO — Norwegian Bokmål Frequency Word List
 
 A 15,000-word frequency list for Norwegian Bokmål, enriched with linguistic metadata.
 
@@ -68,7 +68,7 @@ After running it, update `03_build_final.py` to load and merge the batch files.
 ## Project Structure
 
 ```
-Leximap/
+WordList_NO/
 ├── scripts/
 │   ├── 01_build_candidates.py   # Download + Ordbank matching
 │   ├── 02_enrich.py             # (Optional) LLM enrichment for translations + CEFR
